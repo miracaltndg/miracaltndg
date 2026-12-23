@@ -40,10 +40,6 @@ A cozy **merge puzzle** game for Android and iOS: merge tasty treats, serve cust
   <img src="https://streak-stats.demolab.com?user=miracaltndg&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true" alt="Total contributions" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/A78BFA/miracaltndg" alt="Contribution chart" width="100%" />
-</p>
-
 ## 📫 Contact
 
 <p align="center">
