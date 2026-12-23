@@ -41,7 +41,7 @@ A cozy **merge puzzle** game for Android and iOS: merge tasty treats, serve cust
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=miracaltndg&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://ghchart.rshah.org/A78BFA/miracaltndg" alt="Contribution chart" width="100%" />
 </p>
 
 ## 📫 Contact
