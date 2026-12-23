@@ -34,12 +34,6 @@ A cozy **merge puzzle** game for Android and iOS: merge tasty treats, serve cust
 
 🎬 **Trailer:** [youtu.be/6Zb-DpNLlbk](https://youtu.be/6Zb-DpNLlbk) · 🌐 **Website:** [miracaltndg.github.io](https://miracaltndg.github.io)
 
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=miracaltndg&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
 ## 📫 Contact
 
 <p align="center">
